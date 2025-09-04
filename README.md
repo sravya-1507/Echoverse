@@ -1,2 +1,12 @@
-# Echoverse
-EchoVerse is an AI-powered app that rewrites text into expressive tones like Neutral, Suspenseful, Inspiring, Romantic, Humorous, Motivational, Dramatic, and Mystical, then converts it to natural speech. It enables effortless creation of personalized, tone-adaptive audio content.
+---
+title: Echoverse1
+emoji: 🏆
+colorFrom: green
+colorTo: blue
+sdk: gradio
+sdk_version: 5.44.1
+app_file: app.py
+pinned: false
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference

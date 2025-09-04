@@ -1,0 +1,7 @@
+#requirements
+gradio>=4.36.1
+transformers>=4.42.0
+torch
+numpy
+# soundfile is optional; only needed if you tick "Add background music?"
+soundfile
